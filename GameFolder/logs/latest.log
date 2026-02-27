@@ -1,0 +1,219 @@
+[03:04:00] [Render thread/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[03:04:02] [Render thread/ERROR]: Failed to verify authentication
+com.mojang.authlib.exceptions.InvalidCredentialsException: Status: 401
+	at com.mojang.authlib.exceptions.MinecraftClientHttpException.toAuthenticationException(MinecraftClientHttpException.java:56) ~[authlib-3.3.39.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilUserApiService.fetchProperties(YggdrasilUserApiService.java:132) ~[authlib-3.3.39.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilUserApiService.<init>(YggdrasilUserApiService.java:44) ~[authlib-3.3.39.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.createUserApiService(YggdrasilAuthenticationService.java:153) ~[authlib-3.3.39.jar:?]
+	at dyr.a(SourceFile:680) [1.18.2.jar:?]
+	at dyr.<init>(SourceFile:424) [1.18.2.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:197) [1.18.2.jar:?]
+Caused by: com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 401
+	at com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:78) ~[authlib-3.3.39.jar:?]
+	at com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:48) ~[authlib-3.3.39.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilUserApiService.fetchProperties(YggdrasilUserApiService.java:113) ~[authlib-3.3.39.jar:?]
+	... 5 more
+[03:04:02] [Render thread/INFO]: Setting user: aless_devita
+[03:04:03] [Render thread/INFO]: Backend library: LWJGL version 3.2.2 build 10
+[03:04:29] [Render thread/INFO]: Narrator library for x64 successfully loaded
+[03:04:29] [Render thread/INFO]: Reloading ResourceManager: Default
+[03:04:30] [Render thread/INFO]: Connecting to localhost, 25565
+[03:04:42] [Render thread/INFO]: OpenAL initialized on device OpenAL Soft on Headphone (Realtek(R) Audio)
+[03:04:42] [Render thread/INFO]: Sound engine started
+[03:04:42] [Render thread/INFO]: Created: 1024x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[03:04:42] [Render thread/INFO]: Created: 256x128x4 minecraft:textures/atlas/signs.png-atlas
+[03:04:42] [Render thread/INFO]: Created: 1024x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[03:04:42] [Render thread/INFO]: Created: 1024x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[03:04:42] [Render thread/INFO]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[03:04:42] [Render thread/INFO]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[03:04:42] [Render thread/INFO]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[03:04:44] [Render thread/INFO]: Created: 256x256x0 minecraft:textures/atlas/particles.png-atlas
+[03:04:44] [Render thread/INFO]: Created: 256x256x0 minecraft:textures/atlas/paintings.png-atlas
+[03:04:44] [Render thread/INFO]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[03:04:49] [Render thread/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[03:04:49] [Render thread/WARN]: Unknown custom packed identifier: minecraft:register
+[03:04:49] [Render thread/WARN]: Unknown custom packed identifier: minecraft:register
+[03:04:50] [Render thread/WARN]: Unknown custom packed identifier: vv:server_details
+[03:04:52] [Render thread/INFO]: Loaded 19 advancements
+[03:06:23] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 60s.
+[03:06:34] [Render thread/INFO]: [CHAT] Mode build active !
+[03:06:53] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 30s.
+[03:07:13] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 10s.
+[03:07:18] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 5s.
+[03:07:19] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 4s.
+[03:07:20] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 3s.
+[03:07:21] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 2s.
+[03:07:22] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 1s.
+[03:07:37] [Render thread/INFO]: [CHAT] [AetherisLag] -> remove entity 0
+[03:11:32] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 60s.
+[03:12:01] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 30s.
+[03:12:30] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 10s.
+[03:12:31] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 5s.
+[03:12:32] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 4s.
+[03:12:35] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 3s.
+[03:12:39] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 2s.
+[03:12:44] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 1s.
+[03:12:44] [Render thread/INFO]: [CHAT] [AetherisLag] -> remove entity 0
+[03:14:07] [Render thread/INFO]: [CHAT] Outil NPC recu. Serveur actuel: survie
+[03:14:08] [Render thread/INFO]: [CHAT] [Fondateur] aless_devita has made the advancement [Into Fire]
+[03:14:09] [Render thread/INFO]: Loaded 26 advancements
+[03:16:01] [Render thread/INFO]: [CHAT] --------- Help: Index (1/26) --------------------
+[03:16:01] [Render thread/INFO]: [CHAT] Use /help [n] to get page n of help.
+[03:16:01] [Render thread/INFO]: [CHAT] AetherisLobby: All commands for AetherisLobby
+[03:16:01] [Render thread/INFO]: [CHAT] AetherisLookInventory: All commands for Aetheris...
+[03:16:01] [Render thread/INFO]: [CHAT] Aliases: Lists command aliases
+[03:16:01] [Render thread/INFO]: [CHAT] Bukkit: All commands for Bukkit
+[03:16:01] [Render thread/INFO]: [CHAT] DiscordSRV: All commands for DiscordSRV
+[03:16:01] [Render thread/INFO]: [CHAT] LuckPerms: All commands for LuckPerms
+[03:16:01] [Render thread/INFO]: [CHAT] Minecraft: All commands for Minecraft
+[03:16:01] [Render thread/INFO]: [CHAT] SkinsRestorer: All commands for SkinsRestorer
+[03:16:23] [Render thread/INFO]: [CHAT] --------- Help: Index (2/26) --------------------
+[03:16:23] [Render thread/INFO]: [CHAT] ViaVersion: All commands for ViaVersion
+[03:16:23] [Render thread/INFO]: [CHAT] voicechat: All commands for voicechat
+[03:16:23] [Render thread/INFO]: [CHAT] WorldEdit: All commands for WorldEdit
+[03:16:23] [Render thread/INFO]: [CHAT] /.s: Execute last CraftScript
+[03:16:23] [Render thread/INFO]: [CHAT] //: Toggle the super pickaxe function
+[03:16:23] [Render thread/INFO]: [CHAT] //calculate: Evaluate a mathematical expression
+[03:16:23] [Render thread/INFO]: [CHAT] //center: Set the center block(s)
+[03:16:23] [Render thread/INFO]: [CHAT] //chunk: Set the selection to your current chunk.
+[03:16:23] [Render thread/INFO]: [CHAT] //contract: Contract the selection area
+[03:16:32] [Render thread/INFO]: [CHAT] --------- Help: Index (3/26) --------------------
+[03:16:32] [Render thread/INFO]: [CHAT] //copy: Copy the selection to the clipboard
+[03:16:32] [Render thread/INFO]: [CHAT] //count: Counts the number of blocks matching a ...
+[03:16:32] [Render thread/INFO]: [CHAT] //curve: Draws a spline through selected points
+[03:16:32] [Render thread/INFO]: [CHAT] //cut: Cut the selection to the clipboard
+[03:16:32] [Render thread/INFO]: [CHAT] //cyl: Generates a cylinder.
+[03:16:32] [Render thread/INFO]: [CHAT] //deform: Deforms a selected region with an expr...
+[03:16:32] [Render thread/INFO]: [CHAT] //distr: Get the distribution of blocks in the s...
+[03:16:32] [Render thread/INFO]: [CHAT] //drain: Drain a pool
+[03:16:32] [Render thread/INFO]: [CHAT] //drawsel: Toggle drawing the current selection
+[03:16:42] [Render thread/INFO]: [CHAT] --------- Help: Index (4/26) --------------------
+[03:16:42] [Render thread/INFO]: [CHAT] //expand: Expand the selection area
+[03:16:42] [Render thread/INFO]: [CHAT] //faces: Build the walls, ceiling, and floor of ...
+[03:16:42] [Render thread/INFO]: [CHAT] //fast: Toggle fast mode
+[03:16:42] [Render thread/INFO]: [CHAT] //fill: Fill a hole
+[03:16:42] [Render thread/INFO]: [CHAT] //fillr: Fill a hole recursively
+[03:16:42] [Render thread/INFO]: [CHAT] //flip: Flip the contents of the clipboard acros...
+[03:16:42] [Render thread/INFO]: [CHAT] //flora: Make flora within the region
+[03:16:42] [Render thread/INFO]: [CHAT] //forest: Make a forest within the region
+[03:16:42] [Render thread/INFO]: [CHAT] //generate: Generates a shape according to a for...
+[03:16:52] [Render thread/INFO]: [CHAT] --------- Help: Index (5/26) --------------------
+[03:16:52] [Render thread/INFO]: [CHAT] //generatebiome: Sets biome according to a formula.
+[03:16:52] [Render thread/INFO]: [CHAT] //hcyl: Generates a hollow cylinder.
+[03:16:52] [Render thread/INFO]: [CHAT] //help: Displays help for WorldEdit commands
+[03:16:52] [Render thread/INFO]: [CHAT] //hollow: Hollows out the object contained in th...
+[03:16:52] [Render thread/INFO]: [CHAT] //hpos1: Set position 1 to targeted block
+[03:16:52] [Render thread/INFO]: [CHAT] //hpos2: Set position 2 to targeted block
+[03:16:52] [Render thread/INFO]: [CHAT] //hpyramid: Generate a hollow pyramid
+[03:16:52] [Render thread/INFO]: [CHAT] //hsphere: Generates a hollow sphere.
+[03:16:52] [Render thread/INFO]: [CHAT] //inset: Inset the selection area
+[03:16:59] [Render thread/INFO]: [CHAT] --------- Help: Index (6/26) --------------------
+[03:16:59] [Render thread/INFO]: [CHAT] //limit: Modify block change limit
+[03:16:59] [Render thread/INFO]: [CHAT] //line: Draws line segments between cuboid selec...
+[03:16:59] [Render thread/INFO]: [CHAT] //move: Move the contents of the selection
+[03:16:59] [Render thread/INFO]: [CHAT] //naturalize: 3 layers of dirt on top then rock ...
+[03:16:59] [Render thread/INFO]: [CHAT] //outset: Outset the selection area
+[03:16:59] [Render thread/INFO]: [CHAT] //overlay: Set a block on top of blocks in the r...
+[03:16:59] [Render thread/INFO]: [CHAT] //paste: Paste the clipboard's contents
+[03:16:59] [Render thread/INFO]: [CHAT] //perf: Toggle side effects for performance
+[03:16:59] [Render thread/INFO]: [CHAT] //pos1: Set position 1
+[03:17:05] [Render thread/INFO]: [CHAT] --------- Help: Index (7/26) --------------------
+[03:17:05] [Render thread/INFO]: [CHAT] //pos2: Set position 2
+[03:17:05] [Render thread/INFO]: [CHAT] //pyramid: Generate a filled pyramid
+[03:17:05] [Render thread/INFO]: [CHAT] //regen: Regenerates the contents of the selection
+[03:17:05] [Render thread/INFO]: [CHAT] //reorder: Sets the reorder mode of WorldEdit
+[03:17:05] [Render thread/INFO]: [CHAT] //replace: Replace all blocks in the selection w...
+[03:17:05] [Render thread/INFO]: [CHAT] //rotate: Rotate the contents of the clipboard
+[03:17:05] [Render thread/INFO]: [CHAT] //sel: Choose a region selector
+[03:17:05] [Render thread/INFO]: [CHAT] //set: Sets all the blocks in the region
+[03:17:05] [Render thread/INFO]: [CHAT] //setbiome: Sets the biome of your current block...
+[03:17:16] [Render thread/INFO]: [CHAT] --------- Help: Index (8/26) --------------------
+[03:17:16] [Render thread/INFO]: [CHAT] //shift: Shift the selection area
+[03:17:16] [Render thread/INFO]: [CHAT] //size: Get information about the selection
+[03:17:16] [Render thread/INFO]: [CHAT] //smooth: Smooth the elevation in the selection
+[03:17:16] [Render thread/INFO]: [CHAT] //sphere: Generates a filled sphere.
+[03:17:16] [Render thread/INFO]: [CHAT] //stack: Repeat the contents of the selection
+[03:17:16] [Render thread/INFO]: [CHAT] //timeout: Modify evaluation timeout time.
+[03:17:16] [Render thread/INFO]: [CHAT] //walls: Build the four sides of the selection
+[03:17:16] [Render thread/INFO]: [CHAT] //wand: Get the wand item
+[03:17:16] [Render thread/INFO]: [CHAT] //watchdog: Changes watchdog hook state.
+[03:17:19] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 60s.
+[03:17:28] [Render thread/INFO]: [CHAT] --------- Help: Index (9/26) --------------------
+[03:17:28] [Render thread/INFO]: [CHAT] //world: Sets the world override
+[03:17:28] [Render thread/INFO]: [CHAT] /advancement: A Mojang provided command.
+[03:17:28] [Render thread/INFO]: [CHAT] /aetherislobby:reload: Recharge AetherisLobby
+[03:17:28] [Render thread/INFO]: [CHAT] /ascend: Go up a floor
+[03:17:28] [Render thread/INFO]: [CHAT] /attribute: A Mojang provided command.
+[03:17:28] [Render thread/INFO]: [CHAT] /ban: A Mojang provided command.
+[03:17:28] [Render thread/INFO]: [CHAT] /ban-ip: A Mojang provided command.
+[03:17:28] [Render thread/INFO]: [CHAT] /banlist: A Mojang provided command.
+[03:17:28] [Render thread/INFO]: [CHAT] /biomeinfo: Get the biome of the targeted block.
+[03:17:46] [Render thread/INFO]: [CHAT] --------- Help: Index (10/26) -------------------
+[03:17:46] [Render thread/INFO]: [CHAT] /biomelist: Gets all biomes available.
+[03:17:46] [Render thread/INFO]: [CHAT] /bossbar: A Mojang provided command.
+[03:17:46] [Render thread/INFO]: [CHAT] /brush: Brushing commands
+[03:17:46] [Render thread/INFO]: [CHAT] /build: Active ou desactive le mode build
+[03:17:46] [Render thread/INFO]: [CHAT] /butcher: Kill all or nearby mobs
+[03:17:46] [Render thread/INFO]: [CHAT] /ceil: Go to the ceiling
+[03:17:46] [Render thread/INFO]: [CHAT] /chunkinfo: Get information about the chunk you'...
+[03:17:46] [Render thread/INFO]: [CHAT] /clear: A Mojang provided command.
+[03:17:46] [Render thread/INFO]: [CHAT] /clearclipboard: Clear your clipboard
+[03:17:49] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 30s.
+[03:17:56] [Render thread/INFO]: [CHAT] --------- Help: Index (11/26) -------------------
+[03:17:56] [Render thread/INFO]: [CHAT] /clearhistory: Clear your history
+[03:17:56] [Render thread/INFO]: [CHAT] /clone: A Mojang provided command.
+[03:17:56] [Render thread/INFO]: [CHAT] /cs: Execute a CraftScript
+[03:17:56] [Render thread/INFO]: [CHAT] /cycler: Block data cycler tool
+[03:17:56] [Render thread/INFO]: [CHAT] /data: A Mojang provided command.
+[03:17:56] [Render thread/INFO]: [CHAT] /datapack: A Mojang provided command.
+[03:17:56] [Render thread/INFO]: [CHAT] /debug: A Mojang provided command.
+[03:17:56] [Render thread/INFO]: [CHAT] /defaultgamemode: A Mojang provided command.
+[03:17:56] [Render thread/INFO]: [CHAT] /delchunks: Delete chunks that your selection in...
+[03:18:03] [Render thread/INFO]: [CHAT] --------- Help: Index (12/26) -------------------
+[03:18:03] [Render thread/INFO]: [CHAT] /deltree: Floating tree remover tool
+[03:18:03] [Render thread/INFO]: [CHAT] /deop: A Mojang provided command.
+[03:18:03] [Render thread/INFO]: [CHAT] /descend: Go down a floor
+[03:18:03] [Render thread/INFO]: [CHAT] /difficulty: A Mojang provided command.
+[03:18:03] [Render thread/INFO]: [CHAT] /discord: DiscordSRV commands
+[03:18:03] [Render thread/INFO]: [CHAT] /effect: A Mojang provided command.
+[03:18:03] [Render thread/INFO]: [CHAT] /enchant: A Mojang provided command.
+[03:18:03] [Render thread/INFO]: [CHAT] /execute: A Mojang provided command.
+[03:18:03] [Render thread/INFO]: [CHAT] /experience: A Mojang provided command.
+[03:18:09] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 10s.
+[03:18:12] [Render thread/INFO]: [CHAT] --------- Help: Index (13/26) -------------------
+[03:18:12] [Render thread/INFO]: [CHAT] /extinguish: Extinguish nearby fire
+[03:18:12] [Render thread/INFO]: [CHAT] /farwand: Wand at a distance tool
+[03:18:12] [Render thread/INFO]: [CHAT] /fill: A Mojang provided command.
+[03:18:12] [Render thread/INFO]: [CHAT] /fixlava: Fix lava to be stationary
+[03:18:12] [Render thread/INFO]: [CHAT] /fixwater: Fix water to be stationary
+[03:18:12] [Render thread/INFO]: [CHAT] /floodfill: Flood fill tool
+[03:18:12] [Render thread/INFO]: [CHAT] /fly: Active ou desactive le fly staff
+[03:18:12] [Render thread/INFO]: [CHAT] /forceload: A Mojang provided command.
+[03:18:12] [Render thread/INFO]: [CHAT] /forestgen: Generate a forest
+[03:18:14] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 5s.
+[03:18:15] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 4s.
+[03:18:16] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 3s.
+[03:18:19] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 2s.
+[03:18:19] [Render thread/INFO]: [CHAT] --------- Help: Index (14/26) -------------------
+[03:18:19] [Render thread/INFO]: [CHAT] /function: A Mojang provided command.
+[03:18:19] [Render thread/INFO]: [CHAT] /gamemode: A Mojang provided command.
+[03:18:19] [Render thread/INFO]: [CHAT] /gamerule: A Mojang provided command.
+[03:18:19] [Render thread/INFO]: [CHAT] /give: A Mojang provided command.
+[03:18:19] [Render thread/INFO]: [CHAT] /gmask: Set the global mask
+[03:18:19] [Render thread/INFO]: [CHAT] /grade: Attribue un grade a un joueur
+[03:18:19] [Render thread/INFO]: [CHAT] /green: Converts dirt to grass blocks in the area
+[03:18:19] [Render thread/INFO]: [CHAT] /help: Shows the help menu
+[03:18:19] [Render thread/INFO]: [CHAT] /info: Block information tool
+[03:18:19] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 1s.
+[03:18:19] [Render thread/INFO]: [CHAT] [AetherisLag] -> remove entity 0
+[03:18:55] [Render thread/INFO]: [CHAT] NPC 'profil' supprime.
+[03:20:14] [Render thread/INFO]: [CHAT] Outil NPC recu. Serveur actuel: survie
+[03:20:20] [Render thread/INFO]: [CHAT] NPC cree: tp_survie_1772157725814 -> survie
+[03:20:20] [Render thread/INFO]: [CHAT] NPC cree: tp_survie_1772157725815 -> survie
+[03:20:51] [Render thread/INFO]: [CHAT] NPC tp_survie_1772157725814 reconfigure -> minigame
+[03:20:54] [Render thread/INFO]: [CHAT] NPC tp_survie_1772157725814 reconfigure -> oneblock
+[03:20:57] [Render thread/INFO]: [CHAT] NPC tp_survie_1772157725814 reconfigure -> bedwars1
+[03:21:31] [Render thread/INFO]: [CHAT] NPC 'tp_survie_1772157725814' supprime.
+[03:21:41] [Render thread/INFO]: [CHAT] NPC 'tp_survie_1772157725815' supprime.
+[03:23:11] [Render thread/INFO]: [CHAT] ClearLag | Nettoyage des entites dans 60s.
+[03:23:11] [Render thread/INFO]: Stopping!

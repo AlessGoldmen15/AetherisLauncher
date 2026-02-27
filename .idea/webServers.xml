@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="a13ceb81-02c9-4b10-97e7-8a58432c16db" name="https://github.com/AlessGoldmen15/AetherisLauncher.git" url="https://github.com/AlessGoldmen15/AetherisLauncher.git">
+        <fileTransfer mountedRoot="" accessType="MOUNT" port="0" />
+      </webServer>
+    </option>
+  </component>
+</project>

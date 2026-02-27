@@ -1,0 +1,9 @@
+{
+  "leaderboard": [
+    { "rank": 1, "player": "AetherKing", "points": 12840, "wins": 214 },
+    { "rank": 2, "player": "NovaBlade", "points": 12110, "wins": 198 },
+    { "rank": 3, "player": "LumaFox", "points": 11620, "wins": 176 },
+    { "rank": 4, "player": "HexaFlow", "points": 11040, "wins": 160 },
+    { "rank": 5, "player": "PyroMint", "points": 10580, "wins": 148 }
+  ]
+}

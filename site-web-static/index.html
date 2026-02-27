@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aetheris - Accueil</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="shortcut icon" href="assets/icon.png" type="image/x-icon">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <a class="brand" href="index.html"><img src="assets/logo.png" alt="Aetheris" /></a>
+      <nav class="menu">
+        <a class="active" href="index.html">Accueil</a>
+        <a href="telecharger.html">Telecharger</a>
+        <a href="a-propos.html">A propos</a>
+        <a href="support.html">Support</a>
+        <a href="contact.html">Contact</a>
+        <a href="connexion.html">Se connecter</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="announce-wrap">
+    <div class="container announce-bar">
+      <strong>News</strong>
+      <span data-announcement>Chargement des annonces...</span>
+      <a class="btn btn-ghost" href="a-propos.html">Voir plus</a>
+    </div>
+  </section>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="panel hero-main fade">
+          <div class="hero-content">
+            <div class="logo-row">
+              <img src="assets/logo.png" alt="Aetheris Logo" />
+            </div>
+          <p class="eyebrow">Serveur Minecraft Francais</p>
+          <h1>Aetheris</h1>
+          <p>Une experience mini-jeux competitive inspiree des gros serveurs FR, avec launcher dedie, events et progression saisonniere.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="telecharger.html">Telecharger le launcher</a>
+            <a class="btn btn-secondary" data-link="support" href="support.html">Demander de l aide</a>
+          </div>
+          <div class="status-strip">
+            <span class="status-dot" data-api-dot></span>
+            <span>Serveur: <strong data-server-address>play.aetheris.fr:25565</strong></span>
+            <span>API: <strong data-api-status>ONLINE</strong></span>
+            <span>Ping: <strong data-api-ping>-- ms</strong></span>
+            <span>Joueurs: <strong data-api-players>--</strong></span>
+            <span>Uptime: <strong data-api-uptime>--%</strong></span>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>1.20+</strong>Version</div>
+            <div class="stat"><strong>24/7</strong>Disponibilite</div>
+            <div class="stat"><strong>Events</strong>Toutes les semaines</div>
+          </div>
+          </div>
+        </div>
+        <aside class="panel fade">
+          <h2>Infos rapides</h2>
+          <p>IP: <strong data-server-address>play.aetheris.fr:25565</strong></p>
+          <p>Launcher: version Windows et Java</p>
+          <p>Modes: mini-jeux, classement, cosmetiques</p>
+          <div class="notice">Objectif: une ambiance premium avec gameplay fluide et support reactif.</div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="cards">
+        <article class="card fade">
+          <h3>Launcher optimise</h3>
+          <p>Mises a jour automatiques, installation simple et acces rapide au serveur.</p>
+        </article>
+        <article class="card fade">
+          <h3>Design premium</h3>
+          <p>Style gaming sombre, effets lumineux et interface claire sur mobile et desktop.</p>
+        </article>
+        <article class="card fade">
+          <h3>Support actif</h3>
+          <p>Equipe disponible sur Discord et page support dediee.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="panel fade">
+        <div class="leader-head">
+          <h2>Classements Joueurs</h2>
+          <a class="btn btn-secondary" href="connexion.html">Rejoindre le classement</a>
+        </div>
+        <div class="leader-wrap">
+          <table class="leaderboard">
+            <thead>
+              <tr>
+                <th>Rang</th>
+                <th>Joueur</th>
+                <th>Points</th>
+                <th>Victoires</th>
+              </tr>
+            </thead>
+            <tbody data-leaderboard-body>
+              <tr>
+                <td>#1</td>
+                <td>Chargement...</td>
+                <td>--</td>
+                <td>--</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>Aetheris Network <span data-year></span> - Tous droits reserves.</span>
+      <a data-link="discord" href="https://discord.gg/aetheris">Discord officiel</a>
+    </div>
+  </footer>
+  <script src="assets/config.js"></script>
+  <script src="assets/script.js"></script>
+</body>
+</html>

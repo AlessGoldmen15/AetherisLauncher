@@ -1,0 +1,6 @@
+Aetheris Launcher
+
+- Support multi-serveurs (Direct, BungeeCord, Velocity)
+- Sauvegarde locale de configuration
+- Test de disponibilite serveur
+- Connexion directe via minecraft://connect
